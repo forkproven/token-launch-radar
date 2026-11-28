@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longwatch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Longwatch Radar</h1>
+      <p class="tagline">Pre-token protocols, ranked by what their token would be worth if the record stayed as it is — and how to farm each one.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats" aria-label="Board statistics"></div>
+  <nav class="tabs" aria-label="Views">
+    <a href="#/board" data-tab="board">Board</a>
+    <a href="#/live" data-tab="live">Live tokens</a>
+    <a href="#/method" data-tab="method">Method</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="colophon">
+  <p>An implied value is this board's own model claim, worked out from the snapshot's figures alone. It is not a prediction that a token will be issued, or when. Snapshot: <span id="snapshot-note"></span>.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
