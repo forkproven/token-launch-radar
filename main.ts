@@ -2,7 +2,7 @@
 //
 // What a run does, in order:
 //   1. reads the sealed snapshot (default /input/snapshot.json, or --input <file|dir>),
-//   2. ranks every rankable pre-token protocol with the longwatch-1 model in lib/model.ts,
+//   2. ranks every rankable pre-token protocol with the longwatch-2 model in lib/model.ts,
 //   3. refuses to hand in a board the gate would refuse (boardIssue mirrors its rows),
 //   4. writes board.json and the dashboard's data.js into the output directory,
 //   5. copies dashboard/ and screenshots/ across, then writes dossier.json last, with the
