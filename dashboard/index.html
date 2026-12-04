@@ -3,30 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Longwatch Radar — fitted values, launch odds, farm verdicts</title>
+<title>Longwatch Radar - pre-token protocols ranked by implied value</title>
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<header class="masthead">
+<header class="topbar">
   <div class="brand">
-    <div class="brand-mark" aria-hidden="true"><span></span></div>
+    <div class="brand-mark" aria-hidden="true"></div>
     <div>
       <h1>Longwatch Radar</h1>
-      <p class="tagline">Pre-token protocols ranked by a value model fitted on the snapshot itself — with launch odds, expected values, and a farm plan that ends in a verdict.</p>
+      <p class="tagline">Pre-token protocols ranked by implied token value, fitted from the snapshot itself. Every row carries launch odds, a value range and a farm plan priced chain by chain.</p>
     </div>
   </div>
-  <div class="stats" id="stats" aria-label="Integrity strip"></div>
-  <nav class="tabs" aria-label="Views">
-    <a href="#/board" data-tab="board">Board</a>
-    <a href="#/validation" data-tab="validation">Validation</a>
-    <a href="#/live" data-tab="live">Live tokens</a>
-    <a href="#/lanes" data-tab="lanes">All 758, filed</a>
-    <a href="#/method" data-tab="method">Method</a>
-  </nav>
+  <div class="topmeta" id="topmeta"></div>
 </header>
-<main id="view" tabindex="-1"></main>
-<footer class="colophon">
-  <p>Every figure on this page was computed from the snapshot's own numbers by the model in lib/model.ts — fitted, not hand-set, and published with its held-out errors on the Validation tab. An implied value is a model claim, not a promise that a token will be issued. Snapshot: <span id="snapshot-note"></span>.</p>
+<nav class="tabs" id="tabs">
+  <a href="#/board" data-tab="board">Board</a>
+  <a href="#/validation" data-tab="validation">Validation</a>
+  <a href="#/live" data-tab="live">Live tokens</a>
+</nav>
+<main id="view"></main>
+<footer class="foot">
+  <p>Model <span id="foot-model"></span>. Values are model estimates fitted on the snapshot's own tokenized protocols, not prices and not advice. Farm plans are priced from the stated chain cost profiles in the Validation view; a plan's cost is an estimate, and a protocol's own pages govern any real position.</p>
 </footer>
 <script src="../data.js"></script>
 <script src="app.js"></script>
